@@ -1,7 +1,7 @@
 'use client';
 
 import { useState } from 'react';
-
+import Image from 'next/image';
 const testimonials = [
   {
     name: 'Sophie Lee',
@@ -36,12 +36,14 @@ export function Testimonial() {
     <section id="testimonials" className="py-20 bg-white px-4 md:px-16">
       <h2 className="text-4xl font-bold text-center mb-12">What Our Users Say</h2>
       <div className="max-w-2xl mx-auto text-center relative bg-gray-50 p-10 rounded-2xl shadow-lg">
-        <img
-          src={testimonials[index].image}
-          alt={testimonials[index].name}
-          className="w-20 h-20 rounded-full mx-auto mb-4"
-        />
-        <p className="text-lg text-gray-700 italic">"{testimonials[index].quote}"</p>
+       <Image
+  src={testimonials[index].image}
+  alt={testimonials[index].name}
+  width={80}
+  height={80}
+  className="rounded-full mx-auto mb-4"
+/>
+        <p className="text-lg text-gray-700 italic">{testimonials[index].quote}</p>
         <h4 className="mt-6 font-semibold text-gray-900">{testimonials[index].name}</h4>
         <p className="text-sm text-gray-500">{testimonials[index].title}</p>
 

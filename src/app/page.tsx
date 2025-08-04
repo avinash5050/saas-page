@@ -5,6 +5,8 @@ import { Pricing } from "@/sections/Pricing";
 import { Testimonial } from "@/sections/Testimonial";
 import { FAQ } from "@/sections/FAQ";
 import { Footer } from "@/sections/Footer";
+import { ContactForm } from "@/sections/contactForm";
+
 export default function Home() {
   return (
     <main>
@@ -15,6 +17,7 @@ export default function Home() {
       <Pricing />
       <Testimonial />
       <FAQ />
+      <ContactForm />
       <Footer />
     </main>
   );
